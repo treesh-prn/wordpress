@@ -1,0 +1,19 @@
+# Local WordPress configuration.
+wp-config.php
+.env
+.env.*
+
+# User uploads and generated media.
+wp-content/uploads/
+wp-content/upgrade/
+
+# Runtime/cache artifacts.
+wp-content/cache/
+wp-content/debug.log
+*.log
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
